@@ -1,6 +1,6 @@
 Edit pivot
 
-!!Note!! Please put script in the Folder which named with Editor
+!!Note!! Please put script in the Folder which named "Editor"
 
 [Download Script](https://github.com/Yu5h1/UnityExtension/releases/download/v0.0.0/PivotEditor.cs)
 
