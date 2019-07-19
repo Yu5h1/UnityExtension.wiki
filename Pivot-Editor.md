@@ -6,4 +6,4 @@ Edit pivot
 
 ![previews](https://user-images.githubusercontent.com/30456365/60446708-812e6c80-9c54-11e9-9644-c3f2ab3b8501.gif)
 
-`_**Hold shift for activate snap mod**_`
+`_**Hold shift key to activate snap vertex mod**_`
