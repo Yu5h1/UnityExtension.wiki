@@ -1,3 +1,3 @@
 Welcome to the my Unity Extension wiki!
-* [Selection Recorder](https://github.com/Yu5h1/UnityExtension/wiki/Selection-Recorder)
+* [Inspector Enhancer](https://github.com/Yu5h1/UnityExtension/wiki/InspectorEnhancer)
 * [Pivot Editor](https://github.com/Yu5h1/UnityExtension/wiki/Pivot-Editor)
